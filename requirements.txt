@@ -1,0 +1,21 @@
+# Core scientific libraries
+numpy>=1.24.0
+matplotlib>=3.8.0
+scikit-image>=0.22.0
+scikit-learn>=1.4.0
+pillow>=10.0.0
+
+# Astronomy & data handling
+astropy>=6.0.0
+astroquery>=0.4.7
+photutils>=1.11.0
+
+# Visualization and mapping
+folium>=0.15.0
+
+# System and utility modules
+opencv-python-headless>=4.9.0
+
+# Optional (used in Jupyter/Colab visualization)
+ipython>=8.15.0
+
